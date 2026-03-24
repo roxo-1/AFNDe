@@ -1,0 +1,17 @@
+# AFND-e com cadeia de epsilons e estado inicial que vira final
+# Alfabeto
+A a
+
+# Estados
+Q A B C
+
+# Estado inicial
+q A
+
+# Estados finais
+F C
+
+# Transicoes
+T A e B
+T B e C
+T C a C
